@@ -1,4 +1,4 @@
-# SSE 长连接演示（Java + Nginx）
+# SSE 长连接演示（Java + Nginx）部署到阿里云SAE
 
 一个可本地运行、可镜像化部署到阿里云 SAE 的 Server-Sent Events 示例项目。浏览器访问指定域名后先到前端 Nginx，再由 Nginx 将 `/api/*` 同源转发到 Java 后端；SSE 响应以流式方式透传，不经过浏览器跨域，也不被 Nginx 缓冲。
 
